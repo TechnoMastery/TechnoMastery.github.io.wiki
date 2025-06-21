@@ -1,35 +1,28 @@
 ```diff
-- SYSTEM INTEGRITY ALERT - SECURITY BREACH CONFIRMED
-
-██╗    ██╗ █████╗ ██████╗ ███╗   ██╗██╗███╗   ██╗ ██████╗ 
-██║    ██║██╔══██╗██╔══██╗████╗  ██║██║████╗  ██║██╔════╝ 
-██║ █╗ ██║███████║██████╔╝██╔██╗ ██║██║██╔██╗ ██║██║  ███╗
-██║███╗██║██╔══██║██╔══██╗██║╚██╗██║██║██║╚██╗██║██║   ██║
-╚███╔███╔╝██║  ██║██║  ██║██║ ╚████║██║██║ ╚████║╚██████╔╝
- ╚══╝╚══╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝╚═╝  ╚═══╝ ╚═════╝ 
-
-=== SECURITY NOTICE ===
-Unauthorized kernel-level access detected
-Root privileges obtained by external process
-Secure boot validation failed
-
-=== COMPROMISE EVIDENCE ===
-- /etc/shadow modification detected
-- SSH keys rotated without authorization
-- SELinux policy overridden
-- Hidden cronjob established (pid 667)
-
-=== ACTIVE THREATS ===
-- Persistent backdoor (systemd service modified)
-- Memory scraper active (dump size: 1.4MB)
-- Network sniffing module loaded
-
-=== SYSTEM INFORMATION ===
-Host: $(hostname)
-Last patched: 87 days ago
-Vulnerability: CVE-2023-4863 (Critical)
-
-! IMMEDIATE ISOLATION REQUIRED !
-All network interfaces should be considered compromised
-All storage devices potentially infected
+- █ SYSTEM FAILURE INITIATED █
+- 
+- > ALERT: UNRECOVERABLE WRITE ERROR
+- > LOCATION: /var/lib/github/wiki_cache
+- > CAUSE: BITROT DETECTED IN STORAGE CLUSTER
+-
+- ATTEMPTING DATA RECOVERY...
+- RECOVERY STATUS: [FAILED]
+-
+- DECODING LAST VALID MESSAGE:
+- "Critical security update required"
+- "Patch CVE-2023-4863 immediately"
+-
+- ! WARNING: MEMORY CORRUPTION SPREADING !
+-
+- [ERROR] OUTPUT FILTER FAILURE:
+- Original: This text should be visible
+- Current: Th↑s t↨xt sh☰uld be v♠sible
+-
+- [CRITICAL] TOTAL ENCODING FAILURE:
+- 01010100 01101000 01100101 00100000 
+- ✡⚕♄⍓ ⎎⚍⌰⌰ ⍜⏚⎎⎍⌇☊⏃⏁⟟⍜⋏ 
+- ⏁⍀⏃⋏⌇⌰⏃⏁⟟⍜⋏ ⟟⋔⌿⍜⌇⌇⟟⍙⌰⟒
+-
+- ████ CONNECTION TERMINATED ████
+- ██ (23:59:59) SYSTEM SHUTDOWN ██
 ```
