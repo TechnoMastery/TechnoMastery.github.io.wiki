@@ -1,4 +1,3 @@
-<span style="color:#ff0000">
 #  Go away, flee here There are only traitors
 diff Go away, flee here There are only traitors
 Go away, flee here There are only traitors
@@ -2982,4 +2981,3 @@ Go away, flee here There are only traitors
 Go away, flee here There are only traitors
 Go away, flee here There are only traitors
 Go away, flee here There are only traitors
-</span>
